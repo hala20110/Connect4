@@ -4,11 +4,11 @@ A Connect 4 game with three different AI algorithms to compare their performance
 
 ## Features
 
-- 🎮 Play against AI with a graphical interface (Pygame)
-- 🤖 Three AI algorithms to choose from
-- 📊 Visual board heuristic display
-- 🌲 Decision tree visualization in terminal
-- 🎯 Adjustable search depth (K value)
+-  Play against AI with a graphical interface (Pygame)
+-  Three AI algorithms to choose from
+-  Visual board heuristic display
+-  Decision tree visualization in terminal
+-  Adjustable search depth (K value)
 
 ## Algorithms
 
